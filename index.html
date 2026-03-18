@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUNNYhack</title>
+
+<style>
+:root{
+    --bg:#0e0e0e;
+    --card:#161616;
+    --text:#eaeaea;
+    --sub:#a0a0a0;
+    --accent:#ffffff;
+}
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    scroll-behavior:smooth;
+}
+
+/* HERO */
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+h1{
+    margin:0;
+}
+
+.bunny{
+    font-family: Impact, Arial Black, sans-serif;
+    font-weight:900;
+    font-size:70px;
+}
+
+.hack{
+    font-family: Arial, sans-serif;
+    font-size:18px;
+    letter-spacing:2px;
+    margin-left:5px;
+}
+
+/* SECCIONES */
+section{
+    max-width:900px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+h2{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+p{
+    color:var(--sub);
+    line-height:1.6;
+}
+
+/* CARD */
+.card{
+    background:var(--card);
+    padding:30px;
+    border-radius:18px;
+}
+
+/* INFO EXTRA */
+.highlight{
+    margin-top:20px;
+    padding:15px;
+    border-left:3px solid white;
+    color:#cfcfcf;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:50px 20px;
+    background:#080808;
+    font-size:14px;
+}
+
+/* SCROLL ANIM */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.7s ease;
+}
+
+.fade.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>
+        <span class="bunny">BUNNY</span><span class="hack">hack</span>
+    </h1>
+    <p>Programación, tecnología y más (NO solo hacking ético)</p>
+</header>
+
+<section class="fade">
+    <div class="card">
+        <h2>¿Qué es BunnyHack?</h2>
+        <p>
+        <strong>Bunny Hack</strong> es un grupo enfocado en aprender programación y ciberseguridad desde cero hasta niveles más avanzados. 
+        Su objetivo es ayudar a los miembros a desarrollar habilidades prácticas en áreas como desarrollo web, automatización, Linux y fundamentos de hacking ético, siempre dentro de un enfoque legal.
+        </p>
+
+        <p>
+        Dentro del grupo se comparten recursos, retos, proyectos y guías paso a paso para aprender haciendo. También se fomenta la colaboración entre miembros, el pensamiento crítico y la curiosidad tecnológica.
+        </p>
+
+        <p>
+        Bunny Hack busca crear una comunidad donde aprender sea divertido, accesible y constante, sin importar el nivel inicial de cada persona.
+        </p>
+    </div>
+</section>
+
+<section class="fade">
+    <div class="card">
+        <h2>Cursos Gratis</h2>
+        <p>
+        Bunny Hack te ofrece cursos gratis si eres principiante.
+        Aprovecha 3 meses de cursos gratis sin gastar dinero ni tiempo.
+        </p>
+
+        <div class="highlight">
+            ¿Sabías que los cursos los da un menor de edad?
+        </div>
+    </div>
+</section>
+
+<section class="fade">
+    <div class="card">
+        <h2>Contacto</h2>
+        <p>
+        ¿Tienes dudas o quieres unirte?
+        </p>
+        <p>
+        +52 81 2751 2356
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 BUNNYhack
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+    faders.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 50){
+            el.classList.add('visible');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
